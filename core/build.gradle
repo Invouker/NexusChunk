@@ -82,7 +82,7 @@ dependencies {
 	testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
     //google guava
-    implementation("com.google.guava:guava:33.5.0-jre")
+    implementation("com.google.guava:guava:33.7.2-jre")
     implementation 'com.google.code.gson:gson:2.10.1'
 }
 
